@@ -11,6 +11,10 @@ This project turns the Assignment 001 investigation and implementation plan into
 - Nine automated tests covering flow direction, mass balance, boundaries, regression and input validation.
 - Local HTTP server bound to 127.0.0.1 only; no external API or API key is used.
 
+## Example output
+
+![3-Tank simulator result chart](docs/result_chart.svg)
+
 ## Model and assumptions
 For tank cross-sectional area A:
 

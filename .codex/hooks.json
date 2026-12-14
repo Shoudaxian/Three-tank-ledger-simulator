@@ -1,0 +1,8 @@
+{
+  "hooks": {
+    "SessionStart": [{"matcher":"startup|resume|clear|compact","hooks":[{"type":"command","command":"python3 .ledger/hooks.py session-start --client codex","commandWindows":"python .ledger\\hooks.py session-start --client codex","timeout":30,"statusMessage":"Ledger 요약을 넣는 중"}]}],
+    "UserPromptSubmit": [{"hooks":[{"type":"command","command":"python3 .ledger/hooks.py prompt --client codex","commandWindows":"python .ledger\\hooks.py prompt --client codex","timeout":30,"statusMessage":"Ledger에 라운드를 여는 중"}]}],
+    "Stop": [{"hooks":[{"type":"command","command":"python3 .ledger/hooks.py stop --client codex","commandWindows":"python .ledger\\hooks.py stop --client codex","timeout":30,"statusMessage":"Ledger에 기록을 옮기는 중"}]}]
+  },
+  "description":"Ledger hooks for session context, prompt rounds and stop-time evidence."
+}

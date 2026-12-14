@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="320" viewBox="0 0 900 320">
+<rect width="900" height="320" fill="white"/>
+<text x="450" y="18" text-anchor="middle" font-family="Arial" font-size="15">3-Tank simulation result · 600 s</text>
+<line x1="55" y1="25.0" x2="875" y2="25.0" stroke="#e4e7ec"/><text x="8" y="29" font-family="Arial" font-size="12" fill="#667085">1.2</text>
+<line x1="55" y1="88.8" x2="875" y2="88.8" stroke="#e4e7ec"/><text x="8" y="93" font-family="Arial" font-size="12" fill="#667085">0.9</text>
+<line x1="55" y1="152.5" x2="875" y2="152.5" stroke="#e4e7ec"/><text x="8" y="157" font-family="Arial" font-size="12" fill="#667085">0.6</text>
+<line x1="55" y1="216.2" x2="875" y2="216.2" stroke="#e4e7ec"/><text x="8" y="220" font-family="Arial" font-size="12" fill="#667085">0.3</text>
+<line x1="55" y1="280" x2="875" y2="280" stroke="#e4e7ec"/><text x="8" y="284" font-family="Arial" font-size="12" fill="#667085">0.0</text>
+<polyline points="55,163 88,169 121,173 153,173 186,171 219,170 252,168 285,166 317,164 350,163 383,162 416,160 449,159 481,158 514,158 547,157 580,156 613,156 645,155 678,155 711,154 744,154 777,154 809,153 842,153 875,153" fill="none" stroke="#2563eb" stroke-width="3"/>
+<polyline points="55,206 88,211 121,205 153,200 186,197 219,194 252,192 285,190 317,188 350,187 383,186 416,185 449,184 481,183 514,182 547,181 580,180 613,180 645,179 678,179 711,178 744,178 777,178 809,177 842,177 875,177" fill="none" stroke="#16a34a" stroke-width="3"/>
+<polyline points="55,238 88,213 121,205 153,200 186,197 219,194 252,192 285,190 317,188 350,187 383,186 416,184 449,183 481,183 514,182 547,181 580,180 613,180 645,179 678,179 711,178 744,178 777,178 809,177 842,177 875,177" fill="none" stroke="#ea580c" stroke-width="3"/>
+<text x="650" y="310" font-family="Arial" font-size="12" fill="#2563eb">Tank 1</text><text x="725" y="310" font-family="Arial" font-size="12" fill="#16a34a">Tank 2</text><text x="800" y="310" font-family="Arial" font-size="12" fill="#ea580c">Tank 3</text>
+</svg>

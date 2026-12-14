@@ -7,7 +7,7 @@ A runnable educational simulator for water-level changes in three connected tank
 - Three tanks, two pump inputs, two bidirectional links, and three outlets.
 - Browser UI for initial levels, pump rates, duration, and time step.
 - Tank visualization, history chart, flow summary, and CSV export.
-- Nine automated tests for flow direction, mass balance, boundaries, regression, and input validation.
+- Automated tests for flow direction, mass balance, boundaries, regression, and input validation.
 
 ## Requirements
 Python 3.10+, modern browser. Standard library only; no pip install or API key required.
@@ -23,7 +23,7 @@ Open http://127.0.0.1:8000.
 Constant tank area and discharge coefficient, idealized orifice flow, fixed pump rates, and Forward Euler integration are used. This is an educational example, not a calibrated digital twin of the class apparatus. Actual apparatus drawings and calibration measurements were not available.
 
 ## Agent / Harness
-Agent configuration and operating guidance are included in `.codex/`, `.claude/`, `.agents/`, `AGENTS.md`, and `AGENT_GUIDE.md`. The human decides scope, physical assumptions, acceptance criteria, and publication. Agent assistance is used for implementation drafts, tests, review, and documentation.
+Agent operating guidance and client hook configuration are included. The separate Ledger runtime folder is not currently present in this repository, so Ledger hooks that call `.ledger/hooks.py` are not runnable from a clean clone. The human decides scope, physical assumptions, acceptance criteria, and publication. Agent assistance is used for implementation drafts, tests, review, and documentation.
 
 ## Structure
 - `src/three_tank.py`: simulation model
@@ -31,4 +31,4 @@ Agent configuration and operating guidance are included in `.codex/`, `.claude/`
 - `web/`: browser UI
 - `tests/`: automated tests
 - `docs/`: plan, traceability, references, inspection notes
-- `.ledger/`: activity ledger runtime
+- `AGENTS.md`, `AGENT_GUIDE.md`, `.codex/`, `.claude/`, `.agents/`: Agent instructions and hooks

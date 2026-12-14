@@ -12,9 +12,9 @@
 | R-08 | Volume/mass-balance verification | `src/three_tank.py`, `tests/test_three_tank.py` | Conservation and residual assertions | Implemented |
 | R-09 | Reject invalid input | `src/three_tank.py`, `app.py` | Unit test and API 400 code path | Implemented; HTTP runtime smoke not independently verified in inspection |
 | R-10 | First-run instructions | `README.md` | Follow README from a clean clone | Documented |
-| R-11 | Agent/Harness configuration | `AGENTS.md`, `AGENT_GUIDE.md`, client hook files and `.ledger/` | Inspect configuration and operating guide | Included in source archive; upload verification pending |
+| R-11 | Agent/Harness configuration | `AGENTS.md`, `AGENT_GUIDE.md`, `.codex/`, `.claude/`, `.agents/` | Inspect operating guide and client hook configuration | Partial: `.ledger/` runtime source still needs uploading |
 | R-12 | Calibrate to actual class apparatus | Not implemented | Requires apparatus drawing and measured parameters | Not implemented; source materials did not include calibration data |
-| R-13 | Public GitHub repository | GitHub repository | Open URL while logged out | Repository created; content publication pending |
+| R-13 | Public GitHub repository | https://github.com/Shoudaxian/Three-tank-ledger-simulator | Open URL while logged out | Public repository created; core source/docs uploaded; final audit pending |
 
 ## Scope changes and omissions
 The initial investigation did not include the actual apparatus drawing or calibrated values. Assignment 002 therefore uses an educational reference model and editable example parameters; it does not claim to reproduce the physical class apparatus. HTTP behavior was not independently smoke-tested during the independent inspection because that environment denied loopback socket access. These limitations are retained rather than reported as completed work.

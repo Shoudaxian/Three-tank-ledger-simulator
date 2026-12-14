@@ -49,7 +49,7 @@ Open http://127.0.0.1:8000 in a browser. Change the input values and select ì‹œë
 - `.ledger/`: Ledger workflow implementation and configuration
 
 ## Agent / Harness usage
-The project retains the Ledger workflow. Agent client hook configurations call `.ledger/hooks.py` at session start, prompt submission and stop events. The Agent may inspect files, implement the simulator, run tests and update documentation. It must not publish commits, install packages, access external APIs, or change calibration assumptions without human approval. The human decides physical assumptions, scope, parameter meanings, acceptance criteria and whether the repository is safe to publish.
+The source archive contains a Ledger workflow and client hook configuration files. The hook configuration files are present in this repository, but the `.ledger/` runtime implementation has not yet been uploaded; therefore Ledger hooks are not runnable from a clean clone until that directory is added. The Agent may inspect files, implement the simulator, run tests and update documentation. It must not publish commits, install packages, access external APIs, or change calibration assumptions without human approval. The human decides physical assumptions, scope, parameter meanings, acceptance criteria and whether the repository is safe to publish.
 
 ## Validation
 Run `python -m unittest discover -s tests -v`. The test suite checks empty-system stability, zero flow at equal levels, direction reversal, internal-transfer conservation, whole-system mass balance, level bounds and overflow accounting, downstream-flow regression, time-step stability, and invalid input rejection.

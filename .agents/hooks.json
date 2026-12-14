@@ -1,0 +1,7 @@
+{
+  "simple-ledger": {
+    "SessionStart": [{"type":"command","command":"python ../.ledger/hooks.py session-start --client antigravity","timeout":30}],
+    "PreInvocation": [{"type":"command","command":"python ../.ledger/hooks.py prompt --client antigravity","timeout":30}],
+    "Stop": [{"type":"command","command":"python ../.ledger/hooks.py stop --client antigravity","timeout":30}]
+  }
+}

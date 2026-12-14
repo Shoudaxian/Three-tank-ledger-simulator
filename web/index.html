@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>3-Tank Simulator</title><link rel="stylesheet" href="style.css">
+</head>
+<body><main class="wrap">
+<header><div><p class="eyebrow">MVP · MASS BALANCE MODEL</p><h1>3-Tank Simulator</h1><p class="sub">세 개의 연결된 탱크에서 수위와 유량의 변화를 확인합니다.</p></div><span class="tag">예시 파라미터</span></header>
+<section class="panel controls"><h2>시뮬레이션 설정</h2><div class="fields">
+<label>초기 수위 T1 (m)<input id="h1" type="number" min="0" max="1.2" step="0.01" value="0.55"></label>
+<label>초기 수위 T2 (m)<input id="h2" type="number" min="0" max="1.2" step="0.01" value="0.35"></label>
+<label>초기 수위 T3 (m)<input id="h3" type="number" min="0" max="1.2" step="0.01" value="0.20"></label>
+<label>펌프 1 (L/s)<input id="p1" type="number" min="0" step="0.01" value="0.20"></label>
+<label>펌프 3 (L/s)<input id="p3" type="number" min="0" step="0.01" value="0.10"></label>
+<label>총 시간 (s)<input id="duration" type="number" min="0.1" step="1" value="600"></label>
+<label>시간 간격 (s)<input id="dt" type="number" min="0.001" step="0.01" value="0.1"></label>
+</div><div class="actions"><button id="run">시뮬레이션 실행</button><button id="reset" class="secondary">기본값 복원</button><button id="csv" class="secondary" disabled>CSV 내보내기</button></div><p id="status" role="status">기본 예시 조건으로 실행할 수 있습니다.</p></section>
+<section class="panel"><div class="section-head"><h2>탱크 수위</h2><span class="muted">최대 높이 1.2 m</span></div><div class="tanks"><div class="tank"><b>Tank 1</b><div class="vessel"><div class="water" id="water1"></div></div><strong id="level1">0.55 m</strong></div><div class="pipe">⇄</div><div class="tank"><b>Tank 2</b><div class="vessel"><div class="water" id="water2"></div></div><strong id="level2">0.35 m</strong></div><div class="pipe">⇄</div><div class="tank"><b>Tank 3</b><div class="vessel"><div class="water" id="water3"></div></div><strong id="level3">0.20 m</strong></div></div></section>
+<section class="panel"><div class="section-head"><h2>시간에 따른 수위</h2><span class="muted">m · 시간(s)</span></div><canvas id="chart" width="900" height="300" aria-label="세 탱크 수위 변화 그래프"></canvas></section>
+<section class="panel"><h2>실행 결과</h2><div class="metrics" id="metrics"><div><span>초기 전체 부피</span><b>—</b></div><div><span>최종 전체 부피</span><b>—</b></div><div><span>펌프 유입</span><b>—</b></div><div><span>출구 배출</span><b>—</b></div><div><span>Overflow</span><b>—</b></div><div><span>질량수지 잔차</span><b>—</b></div></div><h3>최종 단계 유량 (m³/s)</h3><div class="table-scroll"><table><thead><tr><th>항목</th><th>유량</th></tr></thead><tbody id="flowRows"><tr><td colspan="2">실행 후 표시됩니다.</td></tr></tbody></table></div></section>
+<footer>본 프로그램은 공개된 3-Tank 기준 모델을 바탕으로 한 교육용 개념 시뮬레이터입니다. 실제 장치의 측정값이나 보정된 예측이 아닙니다.</footer>
+</main><script src="app.js"></script></body></html>
